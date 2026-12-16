@@ -1,0 +1,383 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Bills — LifeSorted</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5f2717f922940b61===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-calm': '#059669',
+        'slate-ink': '#0F172A',
+        'crisp-canvas': '#F8FAFC',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#006948',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D1FAE5',
+        'light-on-primary-container': '#064E3B',
+        'light-secondary': '#3E6753',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#1E293B',
+        'light-tertiary': '#9B3E3B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEE2E2',
+        'light-on-tertiary-container': '#7F1D1D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'dark-primary': '#68DBA9',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#064E3B',
+        'dark-on-primary-container': '#D1FAE5',
+        'dark-secondary': '#A4D0B8',
+        'dark-on-secondary': '#0C3726',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#FFB3AE',
+        'dark-on-tertiary': '#601214',
+        'dark-tertiary-container': '#7F1D1D',
+        'dark-on-tertiary-container': '#FEE2E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#020617',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#1E293B',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-surface-container-highest': '#64748B',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '16px',
+        '2xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Wix Madefor Display"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface relative">
+
+    <!-- Sticky App Header + Top Category Filter Pills -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin pt-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-md mb-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-DEFAULT bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+          </div>
+          <div>
+            <h1 class="font-headline text-headline-md text-light-on-surface leading-tight" data-design-text-token="headline-md">Monthly Bills</h1>
+            <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">December 2026 • Utilities &amp; Home</p>
+          </div>
+        </div>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Household notifications" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md">notifications</span>
+        </button>
+      </div>
+
+      <nav aria-label="Category filters" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-md">
+        <a href="../today-overview/TodayOverview.html" class="shrink-0 whitespace-nowrap px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:border-emerald-calm" data-design-text-token="label-md">Today</a>
+        <a href="../monthly-bills/MonthlyBills.html" class="shrink-0 whitespace-nowrap px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">Bills</a>
+        <a href="../kids-activities/KidsActivities.html" class="shrink-0 whitespace-nowrap px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:border-emerald-calm" data-design-text-token="label-md">Kids</a>
+        <a href="../home-maintenance/HomeMaintenance.html" class="shrink-0 whitespace-nowrap px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:border-emerald-calm" data-design-text-token="label-md">Home Fix</a>
+        <a href="../groceries/Groceries.html" class="shrink-0 whitespace-nowrap px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:border-emerald-calm" data-design-text-token="label-md">Groceries</a>
+        <a href="../travel/Travel.html" class="shrink-0 whitespace-nowrap px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:border-emerald-calm" data-design-text-token="label-md">Travel</a>
+        <a href="../daily-tasks/DailyTasks.html" class="shrink-0 whitespace-nowrap px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-md hover:border-emerald-calm" data-design-text-token="label-md">Tasks</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-24 flex flex-col gap-gutter-lg">
+
+      <!-- Total Unpaid Header Card -->
+      <article data-component-id="card-hero" data-component-type="card" data-component-variant="filled" class="bg-light-primary text-light-on-primary rounded-2xl p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md">
+        <div>
+          <p class="font-label text-label-md opacity-90" data-design-text-token="label-md">Total Unpaid Bills</p>
+          <p id="bills-unpaid-total" class="font-headline text-display-lg-mobile tabular-nums mt-gutter-xs" data-design-text-token="display-lg-mobile">RM 433.50</p>
+          <p id="bills-unpaid-count" class="text-body-sm opacity-90 mt-gutter-xs" data-design-text-token="body-sm">4 unpaid reminders this month</p>
+        </div>
+        <div class="w-12 h-12 rounded-2xl bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance_wallet</span>
+        </div>
+      </article>
+
+      <!-- Add-Bill Form -->
+      <section aria-label="Add Bill Reminder">
+        <form id="add-bill-form" onsubmit="addBill(event)" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-2xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">New Bill Reminder</h2>
+          <div class="grid grid-cols-1 gap-gutter-sm">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Bill Name</span>
+              <input id="bill-name-input" type="text" required placeholder="e.g. Indah Water" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-outline focus:border-emerald-calm focus:ring-1 focus:ring-emerald-calm">
+            </label>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label data-component-id="input-field-compact" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Amount (RM)</span>
+                <input id="bill-amount-input" type="number" step="0.01" min="0.10" required placeholder="24.00" inputmode="decimal" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface tabular-nums placeholder:text-light-outline focus:border-emerald-calm focus:ring-1 focus:ring-emerald-calm">
+              </label>
+              <label data-component-id="input-field-compact" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Due Date</span>
+                <input id="bill-date-input" type="text" required placeholder="28 Dec" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-outline focus:border-emerald-calm focus:ring-1 focus:ring-emerald-calm">
+              </label>
+            </div>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Add Bill Reminder</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Bill Rows -->
+      <section aria-label="Bill List" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">This Month&#39;s Bills</h2>
+        <div id="bills-list" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+    </main>
+
+    <!-- More Sheet Overlay -->
+    <div id="more-sheet" hidden class="fixed inset-x-0 bottom-16 z-30 max-w-md mx-auto px-page-margin pb-gutter-sm">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-2xl p-gutter-md shadow-lg flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between px-gutter-sm py-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">More Household Tools</span>
+          <button type="button" onclick="toggleMoreSheet()" aria-label="Close more menu" class="text-light-outline hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <a href="../home-maintenance/HomeMaintenance.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-DEFAULT hover:bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md text-emerald-calm" aria-hidden="true">home_repair_service</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Home Maintenance</span>
+        </a>
+        <a href="../travel/Travel.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-DEFAULT hover:bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md text-emerald-calm" aria-hidden="true">flight_takeoff</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Travel &amp; Trips</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant max-w-md mx-auto">
+      <div class="grid grid-cols-6 items-center py-gutter-sm px-gutter-xs">
+        <a href="../today-overview/TodayOverview.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../monthly-bills/MonthlyBills.html" class="flex flex-col items-center gap-0.5 text-light-primary">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Bills</span>
+        </a>
+        <a href="../kids-activities/KidsActivities.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">child_care</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Kids</span>
+        </a>
+        <a href="../groceries/Groceries.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_basket</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Grocery</span>
+        </a>
+        <a href="../daily-tasks/DailyTasks.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_box</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Tasks</span>
+        </a>
+        <button type="button" onclick="toggleMoreSheet()" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">more_horiz</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">More</span>
+        </button>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    const bills = [
+      { id: 1, name: 'TNB Electricity Bill', amount: 184.50, due: '18 Dec', paid: false },
+      { id: 2, name: 'Unifi Fibre 300Mbps', amount: 139.00, due: '20 Dec', paid: false },
+      { id: 3, name: 'Coway Water Filter Rental', amount: 78.00, due: '22 Dec', paid: false },
+      { id: 4, name: 'Air Selangor Water Bill', amount: 32.00, due: '25 Dec', paid: false }
+    ];
+
+    function renderBills() {
+      const list = document.getElementById('bills-list');
+      list.innerHTML = '';
+      let unpaidTotal = 0;
+      let unpaidCount = 0;
+
+      bills.forEach((bill) => {
+        if (!bill.paid) {
+          unpaidTotal += bill.amount;
+          unpaidCount += 1;
+        }
+
+        const card = document.createElement('article');
+        card.setAttribute('data-component-id', 'card-action');
+        card.setAttribute('data-component-type', 'card');
+        card.setAttribute('data-component-variant', 'action');
+        card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-2xl p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md';
+
+        const statusBadge = bill.paid
+          ? '<span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Paid</span>'
+          : `<span class="text-body-sm text-light-on-surface-variant">Due ${bill.due}</span>`;
+
+        const btnClass = bill.paid
+          ? 'shrink-0 px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change ease-state-change'
+          : 'shrink-0 px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-md hover:opacity-90 transition-colors duration-state-change ease-state-change';
+
+        const btnLabel = bill.paid ? 'Undo Paid' : 'Mark Paid';
+
+        card.innerHTML = `
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center gap-gutter-sm flex-wrap">
+              <h3 class="font-headline text-title-md text-light-on-surface ${bill.paid ? 'line-through opacity-60' : ''}" data-design-text-token="title-md">${bill.name}</h3>
+            </div>
+            <div class="flex items-center gap-gutter-sm mt-gutter-xs">
+              <span class="font-headline text-body-lg text-light-on-surface tabular-nums" data-design-text-token="body-lg">RM ${bill.amount.toFixed(2)}</span>
+              ${statusBadge}
+            </div>
+          </div>
+          <button type="button" onclick="toggleBill(${bill.id})" class="${btnClass}">
+            <span data-design-text-token="label-md">${btnLabel}</span>
+          </button>
+        `;
+        list.appendChild(card);
+      });
+
+      document.getElementById('bills-unpaid-total').textContent = `RM ${unpaidTotal.toFixed(2)}`;
+      document.getElementById('bills-unpaid-count').textContent = `${unpaidCount} unpaid reminder${unpaidCount === 1 ? '' : 's'} this month`;
+    }
+
+    function toggleBill(id) {
+      const item = bills.find((b) => b.id === id);
+      if (item) {
+        item.paid = !item.paid;
+        renderBills();
+      }
+    }
+
+    function addBill(event) {
+      event.preventDefault();
+      const nameInput = document.getElementById('bill-name-input');
+      const amountInput = document.getElementById('bill-amount-input');
+      const dateInput = document.getElementById('bill-date-input');
+      const amount = parseFloat(amountInput.value);
+      if (!nameInput.value.trim() || isNaN(amount)) return;
+
+      bills.unshift({
+        id: Date.now(),
+        name: nameInput.value.trim(),
+        amount: amount,
+        due: dateInput.value.trim() || '30 Dec',
+        paid: false
+      });
+
+      nameInput.value = '';
+      amountInput.value = '';
+      dateInput.value = '';
+      renderBills();
+    }
+
+    function toggleMoreSheet() {
+      const sheet = document.getElementById('more-sheet');
+      sheet.hidden = !sheet.hidden;
+    }
+
+    renderBills();
+  </script>
+
+
+</body></html>
