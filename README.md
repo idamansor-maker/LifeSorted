@@ -1,5 +1,7 @@
 # LifeSorted
 
+Live App: [https://lifesorted.ai.studio](https://lifesorted.ai.studio)
+
 ## Purpose
 
 **LifeSorted** is a calm, practical household organizer designed to keep day-to-day family responsibilities in one place. It brings together monthly bill reminders, weekly grocery budgets, kids' school and extracurricular schedules, home maintenance servicing, family travel itineraries, and daily tasks in a responsive interface that works cleanly on both mobile and desktop.
